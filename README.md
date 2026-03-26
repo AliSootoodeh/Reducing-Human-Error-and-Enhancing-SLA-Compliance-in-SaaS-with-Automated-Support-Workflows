@@ -14,12 +14,6 @@
   End-to-end training and evaluation pipeline.
 - `docs/architecture.md`  
   Predictive automation architecture and deployment flow.
-- `docs/chapter3_methodology_revised.md`  
-  Revised Methodology chapter text.
-- `docs/chapter4_results_discussion_revised.md`  
-  Revised Results & Discussion chapter text.
-- `docs/chapter5_conclusion_recommendations_revised.md`  
-  Revised Conclusion & Recommendations chapter text.
 - `outputs/metrics/`  
   Generated metrics, statistical tests, and summary reports.
 - `outputs/figures/`  
