@@ -1,0 +1,303 @@
+feature,importance
+num__opened_month,0.21250899899936299
+cat__assignment_group_Group 70,0.11306591825483962
+num__opened_hour,0.05529622660016775
+cat__knowledge_True,0.05434582046329763
+num__opened_day_of_week,0.04824689988293219
+cat__knowledge_False,0.04193308092831799
+cat__incident_state_New,0.035667297589573994
+cat__incident_state_Resolved,0.027843462494885066
+cat__assignment_group_Group 9,0.016361028201881796
+cat__incident_state_Active,0.016350809956938425
+cat__u_symptom_Symptom 534,0.015731754117818603
+cat__assignment_group_Group 64,0.01488375363700283
+cat__urgency_1 - High,0.014047681773696575
+cat__priority_2 - High,0.010240987494918143
+cat__assignment_group_Group 24,0.009146995787785817
+cat__location_Location 204,0.00887248050987827
+cat__subcategory_Subcategory 174,0.008800326705092931
+cat__priority_4 - Low,0.008748826542071207
+cat__location_Location 161,0.008687721372654186
+cat__u_symptom_?,0.008474372926166705
+cat__u_symptom_Symptom 491,0.008091987881416846
+cat__impact_3 - Low,0.007101869641982517
+cat__category_Category 46,0.006738864115440499
+cat__location_Location 188,0.006534197469690899
+cat__category_Category 42,0.006446381486463683
+cat__location_Location 143,0.00614274860168887
+cat__u_symptom_infrequent_sklearn,0.0061138935447449345
+cat__location_Location 51,0.00591019678166886
+cat__impact_1 - High,0.005768213799794707
+cat__location_Location 93,0.005463938881799058
+cat__location_Location 125,0.005268095126274013
+cat__subcategory_Subcategory 223,0.00495097992830011
+cat__assignment_group_?,0.004877196448570549
+cat__category_Category 37,0.004798762084413586
+cat__location_Location 108,0.004529605012508675
+cat__assignment_group_Group 23,0.004401413155609672
+cat__category_Category 53,0.004385228904448009
+cat__assignment_group_Group 66,0.003911672591933887
+cat__subcategory_infrequent_sklearn,0.0036405739718624467
+cat__assignment_group_Group 12,0.0034740025534195254
+cat__category_Category 24,0.0033283322982009815
+cat__subcategory_Subcategory 164,0.0030296671934080606
+num__opened_is_weekend,0.002986282344145213
+cat__category_Category 32,0.002915037143454861
+cat__category_Category 26,0.0029125857669293257
+cat__category_Category 51,0.0029007812605258854
+cat__assignment_group_Group 39,0.0028819484149478058
+cat__subcategory_Subcategory 9,0.0027959964713032944
+cat__subcategory_Subcategory 220,0.0026752478489625513
+cat__subcategory_Subcategory 175,0.00257555980618248
+cat__category_Category 9,0.002569394541646871
+cat__urgency_3 - Low,0.0025591431702000514
+cat__category_Category 34,0.002537300605891205
+cat__subcategory_Subcategory 43,0.0024910596519368564
+cat__category_Category 20,0.0023545657223013345
+cat__priority_3 - Moderate,0.0023218558042200094
+cat__location_infrequent_sklearn,0.0022956936552396834
+cat__category_Category 40,0.0021809924839928598
+cat__assignment_group_Group 20,0.0020002278087901224
+cat__u_symptom_Symptom 494,0.001992467680251682
+cat__category_Category 28,0.0018373866513176865
+cat__subcategory_Subcategory 44,0.0016987710589930552
+cat__assignment_group_Group 27,0.0016625619478003327
+cat__assignment_group_Group 19,0.0016072631790966358
+cat__category_Category 57,0.0015776366860043827
+cat__assignment_group_infrequent_sklearn,0.0015760529243715132
+cat__u_symptom_Symptom 4,0.0015742685405062081
+cat__location_Location 43,0.0015500602086230342
+cat__location_Location 46,0.0014865117629611964
+cat__priority_1 - Critical,0.0014694862862426404
+cat__u_symptom_Symptom 387,0.0014426292781475126
+cat__location_Location 199,0.0014379833544140058
+cat__incident_state_Awaiting User Info,0.001419347809601825
+cat__subcategory_Subcategory 135,0.0013756647871825305
+cat__assignment_group_Group 75,0.0013571143753141315
+cat__category_Category 23,0.0012953014714047288
+cat__assignment_group_Group 55,0.0012894443516424214
+cat__subcategory_Subcategory 103,0.0012766356030645288
+cat__category_Category 45,0.0012629443819941702
+cat__u_symptom_Symptom 296,0.0012429465329708235
+cat__category_Category 19,0.0012197257885672409
+cat__u_symptom_Symptom 532,0.0011703872268188505
+cat__location_Location 179,0.00112198517076755
+cat__subcategory_Subcategory 80,0.0010673458315660145
+cat__assignment_group_Group 10,0.0010519997650715698
+cat__category_Category 44,0.0010515423100679504
+cat__subcategory_Subcategory 300,0.0010287395917852502
+cat__urgency_2 - Medium,0.0010274401818503192
+cat__assignment_group_Group 25,0.0010269814054422114
+cat__location_Location 135,0.001019245331349264
+cat__impact_2 - Medium,0.000987398740159115
+cat__location_Location 136,0.000981803163013371
+cat__assignment_group_Group 29,0.0009689511213911373
+cat__category_Category 61,0.0009680119328438094
+cat__location_Location 229,0.0009662509385806426
+cat__location_Location 56,0.0009457088774972348
+cat__subcategory_Subcategory 289,0.0009263434641315607
+cat__assignment_group_Group 69,0.0009188764868157945
+cat__u_symptom_Symptom 118,0.0009160606162989976
+cat__subcategory_Subcategory 36,0.0009021130665866787
+cat__u_symptom_Symptom 506,0.0009011377756617543
+cat__assignment_group_Group 73,0.0008967509465192218
+cat__u_symptom_Symptom 116,0.0008942676522331309
+cat__u_symptom_Symptom 115,0.0008874415229100476
+cat__subcategory_Subcategory 303,0.0008798549708698969
+cat__assignment_group_Group 33,0.0008764550602861075
+cat__assignment_group_Group 49,0.0008699666135297643
+cat__u_symptom_Symptom 470,0.0008334863366955694
+cat__assignment_group_Group 58,0.0007950093152348087
+cat__assignment_group_Group 5,0.0007900865820240092
+cat__subcategory_Subcategory 275,0.0007877565402589882
+cat__location_Location 113,0.0007743331734659338
+cat__location_Location 55,0.0007741787518188288
+cat__subcategory_Subcategory 29,0.0007681393713441114
+cat__assignment_group_Group 57,0.0007597300141037211
+cat__assignment_group_Group 28,0.0007524099110667041
+cat__u_symptom_Symptom 54,0.0007418801936671596
+cat__assignment_group_Group 46,0.0007300601729778806
+cat__assignment_group_Group 76,0.0007113034867582109
+cat__subcategory_Subcategory 170,0.000681556226432752
+cat__location_Location 15,0.0006802668964871466
+cat__assignment_group_Group 65,0.0006742034789394616
+cat__u_symptom_Symptom 6,0.0006643843529521555
+cat__u_symptom_Symptom 120,0.0006620517486494501
+cat__u_symptom_Symptom 571,0.0006580101422292179
+cat__location_Location 39,0.0006567668900467401
+cat__category_infrequent_sklearn,0.0006534597003640777
+cat__subcategory_Subcategory 117,0.000647984091269568
+cat__assignment_group_Group 30,0.0006377663572228672
+cat__location_Location 111,0.0006316360986780708
+cat__category_Category 35,0.0006309288045793974
+cat__subcategory_Subcategory 168,0.0006299531009581461
+cat__assignment_group_Group 31,0.000625114317553367
+cat__subcategory_Subcategory 114,0.0006082823839918269
+cat__assignment_group_Group 22,0.0006052877151539201
+cat__u_symptom_Symptom 208,0.0005968977916165573
+cat__category_Category 55,0.0005894202120855656
+cat__subcategory_Subcategory 125,0.0005718145844004318
+cat__u_symptom_Symptom 592,0.0005705005801912526
+cat__category_Category 43,0.0005542317704457788
+cat__subcategory_Subcategory 105,0.0005281932833743851
+cat__subcategory_Subcategory 123,0.0005269455100471239
+cat__u_symptom_Symptom 607,0.0005244591407497589
+cat__subcategory_Subcategory 88,0.0005116959240140324
+cat__subcategory_Subcategory 249,0.0005004790676403873
+cat__subcategory_Subcategory 185,0.0004897607358689507
+cat__assignment_group_Group 54,0.0004839606520369201
+cat__subcategory_Subcategory 189,0.00047565971298115363
+cat__subcategory_Subcategory 28,0.00046835531839122197
+cat__location_Location 54,0.00044704577557695593
+cat__subcategory_Subcategory 106,0.0004288607153192693
+cat__location_Location 47,0.000418621375770356
+cat__u_symptom_Symptom 87,0.0004010432675123141
+cat__u_symptom_Symptom 65,0.00040068006049376884
+cat__location_Location 59,0.00039264406068541203
+cat__category_?,0.0003835941230406333
+cat__assignment_group_Group 37,0.00038288065114098027
+cat__subcategory_Subcategory 31,0.00038073533212533444
+cat__location_Location 33,0.00037735288558034464
+cat__assignment_group_Group 6,0.00037523891594634065
+cat__location_Location 232,0.0003741321635008383
+cat__subcategory_Subcategory 250,0.00037387365258035736
+cat__subcategory_Subcategory 150,0.0003628485012710998
+cat__location_Location 245,0.00036205598810344365
+cat__assignment_group_Group 72,0.00036190062633437587
+cat__location_Location 96,0.00036172595482096445
+cat__subcategory_Subcategory 191,0.00036042709443332094
+cat__u_symptom_Symptom 119,0.0003555427095518937
+cat__subcategory_Subcategory 163,0.0003339073080205011
+cat__subcategory_Subcategory 75,0.0003301106702853949
+cat__u_symptom_Symptom 10,0.0003293153339594531
+cat__subcategory_Subcategory 305,0.0003233511999081061
+cat__location_Location 222,0.00032133507683062575
+cat__subcategory_Subcategory 243,0.0003095792031247704
+cat__assignment_group_Group 50,0.0003079610372266807
+cat__location_Location 165,0.00030389244074632284
+cat__subcategory_Subcategory 3,0.0003012725324235953
+cat__location_Location 18,0.00029666780635566087
+cat__assignment_group_Group 53,0.00029389006336336766
+cat__subcategory_Subcategory 302,0.0002937532777566712
+cat__subcategory_Subcategory 200,0.00029040361344173426
+cat__assignment_group_Group 56,0.0002866321344217809
+cat__u_symptom_Symptom 471,0.00028390747467575114
+cat__u_symptom_Symptom 5,0.0002826993061419014
+cat__u_symptom_Symptom 105,0.0002809097315203502
+cat__category_Category 13,0.0002755043863953657
+cat__u_symptom_Symptom 117,0.00027383519637185925
+cat__u_symptom_Symptom 474,0.00027089407300106156
+cat__contact_type_Phone,0.00026557080082592605
+cat__location_Location 128,0.00026488977816454564
+cat__subcategory_Subcategory 251,0.0002609491016820363
+cat__location_Location 70,0.00025850318706078916
+cat__subcategory_Subcategory 231,0.0002542901035666
+cat__u_symptom_Symptom 517,0.0002537770144085894
+cat__location_Location 97,0.0002466548920948509
+cat__u_symptom_Symptom 495,0.00024638298144468324
+cat__location_Location 36,0.00024281485096747126
+cat__location_Location 71,0.00023720436954381837
+cat__subcategory_Subcategory 228,0.00023599333690495905
+cat__location_Location 38,0.00022935575828482503
+cat__subcategory_Subcategory 54,0.0002237315602767241
+cat__subcategory_Subcategory 271,0.00021734519747806754
+cat__subcategory_Subcategory 69,0.0002156115584303272
+cat__location_Location 45,0.00021397864986449862
+cat__location_Location 34,0.0002100171046579382
+cat__u_symptom_Symptom 70,0.00020687662702260635
+cat__subcategory_Subcategory 247,0.0002051340629983677
+cat__subcategory_Subcategory 242,0.0002045685569962564
+cat__location_Location 82,0.0002020415759813623
+cat__contact_type_Self service,0.00019868351901955678
+cat__subcategory_Subcategory 224,0.00019662854722858096
+cat__u_symptom_Symptom 218,0.00019522126440597623
+cat__u_symptom_Symptom 127,0.00019296468729526923
+cat__u_symptom_Symptom 458,0.00019186921981622458
+cat__u_symptom_Symptom 102,0.00019026533180534138
+cat__subcategory_Subcategory 134,0.00018885376530694393
+cat__category_Category 56,0.0001839233072733417
+cat__assignment_group_Group 48,0.00018381708508329687
+cat__location_Location 42,0.00018306936121702334
+cat__subcategory_Subcategory 183,0.0001814904718376258
+cat__subcategory_Subcategory 154,0.00018002953130381432
+cat__subcategory_Subcategory 285,0.00017906062136325882
+cat__assignment_group_Group 74,0.00017484904560966845
+cat__subcategory_?,0.00017435884453690777
+cat__subcategory_Subcategory 94,0.00017001260167761196
+cat__category_Category 17,0.00016087167361579776
+cat__assignment_group_Group 15,0.00015953082290086408
+cat__subcategory_Subcategory 72,0.00015936119171382606
+cat__subcategory_Subcategory 301,0.0001578319187693619
+cat__u_symptom_Symptom 587,0.00015038913808988993
+cat__subcategory_Subcategory 270,0.00014961803404835102
+cat__assignment_group_Group 3,0.00014799388527791664
+cat__subcategory_Subcategory 151,0.0001454160366062324
+cat__u_symptom_Symptom 462,0.00014399418588011232
+cat__subcategory_Subcategory 248,0.0001382211117529635
+cat__subcategory_Subcategory 177,0.000136825439254243
+cat__assignment_group_Group 82,0.00013470363437351798
+cat__assignment_group_Group 34,0.0001340540615552163
+cat__location_Location 173,0.00013248375504422378
+cat__subcategory_Subcategory 202,0.00013127584104013197
+cat__u_symptom_Symptom 267,0.0001298336090004566
+cat__subcategory_Subcategory 16,0.0001245839695577073
+cat__assignment_group_Group 51,0.00012261492955666298
+cat__location_Location 91,0.00011418074093898097
+cat__category_Category 38,0.00011334346371866541
+cat__location_Location 41,0.00011189897464725904
+cat__contact_type_Email,0.0001107239745281408
+cat__location_Location 44,0.00010881838417964159
+cat__location_Location 69,0.00010422244482187082
+cat__location_Location 35,0.00010410100963233527
+cat__subcategory_Subcategory 82,0.00010312937214601506
+cat__u_symptom_Symptom 114,0.0001023386992346698
+cat__subcategory_Subcategory 59,9.870982561722604e-05
+cat__u_symptom_Symptom 295,9.634682094690886e-05
+cat__subcategory_Subcategory 255,9.575367448181571e-05
+cat__location_Location 40,9.568551789832128e-05
+cat__category_Category 8,9.007774534733895e-05
+cat__subcategory_Subcategory 127,8.675049001447432e-05
+cat__location_Location 37,8.642916544008362e-05
+cat__subcategory_Subcategory 184,8.63888242600518e-05
+cat__subcategory_Subcategory 110,8.424964776461583e-05
+cat__u_symptom_Symptom 454,8.409376043122986e-05
+cat__assignment_group_Group 21,8.031687199644873e-05
+cat__location_Location 224,7.81736327919858e-05
+cat__subcategory_Subcategory 130,7.663632741783848e-05
+cat__location_Location 83,7.641442102887331e-05
+cat__subcategory_Subcategory 145,7.351643739701714e-05
+cat__location_Location 209,7.003218933081303e-05
+cat__u_symptom_Symptom 465,6.926235816710969e-05
+cat__subcategory_Subcategory 153,6.276489307441669e-05
+cat__location_Location 197,6.106819231712028e-05
+cat__subcategory_Subcategory 215,5.985533121592891e-05
+cat__location_Location 249,5.890437088681496e-05
+cat__subcategory_Subcategory 107,5.884177896662291e-05
+cat__subcategory_Subcategory 146,5.635811878497596e-05
+cat__location_Location 131,5.296406224566351e-05
+cat__subcategory_Subcategory 60,4.781523516619597e-05
+cat__u_symptom_Symptom 9,4.473655952333394e-05
+cat__u_symptom_Symptom 381,4.3822221312716066e-05
+cat__location_Location 210,3.7150006227500146e-05
+cat__subcategory_Subcategory 112,3.6422154505978e-05
+cat__u_symptom_Symptom 455,3.623520872528549e-05
+cat__category_Category 22,3.2806160979346705e-05
+cat__u_symptom_Symptom 468,2.9099265682593334e-05
+cat__location_Location 85,2.7751140610839503e-05
+cat__contact_type_infrequent_sklearn,2.1786487432494142e-05
+cat__u_symptom_Symptom 134,1.977827189866481e-05
+cat__u_symptom_Symptom 420,1.592711630221615e-05
+cat__u_priority_confirmation_infrequent_sklearn,1.4634030246286948e-05
+num__sys_mod_count,1.459915108886092e-05
+cat__notify_Send Email,1.4397312009813747e-05
+cat__subcategory_Subcategory 229,1.247256834018364e-05
+cat__notify_Do Not Notify,9.690778051294904e-06
+cat__category_Category 41,8.388767060719438e-06
+cat__u_symptom_Symptom 596,8.049781274829637e-06
+cat__location_?,6.6808155779806665e-06
+cat__location_Location 242,6.021791115747134e-06
+cat__u_priority_confirmation_False,5.483080964204944e-06
+cat__location_Location 247,2.880266118887318e-06
+cat__incident_state_infrequent_sklearn,3.4163143695418216e-21
+num__reassignment_count,0.0
+num__reopen_count,0.0

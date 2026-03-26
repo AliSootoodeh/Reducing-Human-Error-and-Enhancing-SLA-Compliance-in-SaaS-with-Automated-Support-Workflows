@@ -1,0 +1,13 @@
+{
+  "mcnemar_best_vs_logreg": {
+    "n01": 475,
+    "n10": 276,
+    "p_value": 3.669092229630821e-13
+  },
+  "chi_square_priority_vs_breach": {
+    "chi2": 800.0946334200416,
+    "p_value": 4.127721454924019e-173,
+    "dof": 3,
+    "cramers_v": 0.17919013141153223
+  }
+}
